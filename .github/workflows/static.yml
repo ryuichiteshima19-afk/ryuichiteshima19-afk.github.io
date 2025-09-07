@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ryuichi Teshima — Personal Website</title>
+  <meta name="description" content="Ryuichi Teshima — economics student and CPA candidate; educator at heart." />
+  <meta property="og:title" content="Ryuichi Teshima — Personal Website" />
+  <meta property="og:description" content="Economics BA, Washington University MAcc (’26), CPA candidate (NY)." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, sans-serif; margin: 0; background: #f9fafb; color: #111; }
+    header { background: #0ea5e9; color: #fff; padding: 1rem; }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    .container { max-width: 800px; margin: 0 auto; padding: 1.5rem; }
+    h2 { margin-top: 2rem; font-size: 1.2rem; border-bottom: 2px solid #eee; padding-bottom: .25rem; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+    ul { margin: .5rem 0 0; padding-left: 1.25rem; }
+    ul li { margin-bottom: .5rem; }
+    footer { margin-top: 2rem; padding: 1rem 0; text-align: center; font-size: .9rem; color: #555; }
+    a { color: #0ea5e9; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ryuichi Teshima</h1>
+    <div>Economics • Accounting • CPA Candidate (NY)</div>
+  </header>
+  <main class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>I’m a Master of Accounting student at Washington University in St. Louis (Olin Business School, Merit Scholarship $39,000), and a CPA candidate for New York State. I also co‑founded an education venture to help Japanese students study abroad.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Co‑Founder — Bee Global, LLC (Japan)</h3>
+        <p><em>May 2022 – Aug 2024 • Education & Social Impact</em></p>
+        <ul>
+          <li>Founded a study‑abroad support venture, helping over 200 students and supporting 15 low‑income students with scholarship applications.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Toshin High School — Shimokitazawa</h3>
+        <p><em>Mar 2019 – Apr 2024 • Coaching / Marketing / Management</em></p>
+        <ul>
+          <li>Coached students for university admissions over 3 years.</li>
+          <li>Created marketing materials and managed outreach campaigns.</li>
+          <li>Led a 14‑member student team, achieving strong results for the branch.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="card">
+        <p><strong>Washington University in St. Louis — Olin Business School</strong><br>Master of Accounting • Aug 2025 – May 2026</p>
+      </div>
+      <div class="card">
+        <p><strong>Temple University, PA, USA</strong><br>BA in Economics • Aug 2023 – Jul 2025</p>
+      </div>
+      <div class="card">
+        <p><strong>Murray State University, KY, USA</strong><br>BBA • Aug 2022 – May 2023</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Honors & Certifications</h2>
+      <div class="card">
+        <ul>
+          <li>Dean’s List — Fall 2022, Spring 2023</li>
+          <li>Omicron Delta Epsilon, inducted 2025</li>
+          <li>MOS (Excel 2019, Associate) — 2025</li>
+          <li>CFI Financial Analysis & Modeling Professional (FP&A) — 2025</li>
+          <li>AI for Business & Finance — Columbia Business School, Sep 2025</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="card">
+        <p>Excel (Advanced), R, Python, VBA, Salesforce, Tableau, Power BI, SQL, HTML, CSS, JavaScript, PHP</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:ryuichi.teshima.19@gmail.com">ryuichi.teshima.19@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+12674398777">+1 (267) 439‑8777</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ryuichi-teshima329/">linkedin.com/in/ryuichi-teshima329</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    © <span id="y"></span> Ryuichi Teshima
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
